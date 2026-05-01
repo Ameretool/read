@@ -1,6 +1,6 @@
 [我的独立博客](http://www.oukohou.wang/)
 =================================
-
+  reading hello ga
 includes/widgets/personlized_signature     侧栏心情随笔位置
 
 _includes/widgets/star_post_list             推荐文章
